@@ -1,0 +1,6 @@
+{
+  "framework": "nextjs",
+  "env": {
+    "WEBHOOK_URL": "https://webhook.site/token/74c65430-0c01-472e-b663-6d3bc2a3fae/requests?query=uuid:f697cc84-caa8-4d2b-80cf-60baeb0a3fae"
+  }
+}
